@@ -1,0 +1,8 @@
+{
+  "stage": "gold",
+  "silver_dir": "data\\silver",
+  "gold_dir": "data\\gold",
+  "daily_mix_rows": 16,
+  "imports_rows": 9,
+  "exports_rows": 8
+}

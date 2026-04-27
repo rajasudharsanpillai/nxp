@@ -1,0 +1,5 @@
+{
+  "silver_dir": "data/silver",
+  "gold_dir": "data/gold",
+  "partition_by": ["year", "month", "day"]
+}

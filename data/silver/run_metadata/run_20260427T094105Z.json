@@ -1,0 +1,7 @@
+{
+  "stage": "silver",
+  "bronze_dir": "data\\bronze",
+  "silver_dir": "data\\silver",
+  "flow_rows": 171,
+  "mix_rows": 16
+}

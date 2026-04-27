@@ -1,0 +1,386 @@
+{
+  "ingested_at": "2026-04-27T09:37:32.551489+00:00",
+  "stream": "flows",
+  "zone": "FR",
+  "request": {
+    "url": "https://api.electricitymaps.com/v3/electricity-flows/history?zone=FR",
+    "method": "GET",
+    "params": {
+      "zone": "FR"
+    },
+    "headers": {
+      "auth-token": "UFusP6hNW4PcWr4pAxB4"
+    }
+  },
+  "data": {
+    "zone": "FR",
+    "temporalGranularity": "hourly",
+    "unit": "MW",
+    "history": [
+      {
+        "datetime": "2026-04-26T10:00:00.000Z",
+        "updatedAt": "2026-04-27T06:23:50.340Z",
+        "import": {
+          "BE": 1073,
+          "DE": 268,
+          "ES": 2444,
+          "IT-NO": 369
+        },
+        "export": {
+          "CH": 1031,
+          "GB": 2295,
+          "LU": 139
+        }
+      },
+      {
+        "datetime": "2026-04-26T11:00:00.000Z",
+        "updatedAt": "2026-04-27T06:23:59.006Z",
+        "import": {
+          "BE": 1542,
+          "DE": 607,
+          "ES": 2577,
+          "IT-NO": 42
+        },
+        "export": {
+          "CH": 636,
+          "GB": 2581,
+          "LU": 136,
+          "IT-NO": 17
+        }
+      },
+      {
+        "datetime": "2026-04-26T12:00:00.000Z",
+        "updatedAt": "2026-04-27T06:23:50.340Z",
+        "import": {
+          "BE": 1848,
+          "DE": 972,
+          "ES": 2825,
+          "IT-NO": 1
+        },
+        "export": {
+          "CH": 468,
+          "GB": 2947,
+          "LU": 205,
+          "IT-NO": 36
+        }
+      },
+      {
+        "datetime": "2026-04-26T13:00:00.000Z",
+        "updatedAt": "2026-04-27T06:23:50.340Z",
+        "import": {
+          "BE": 2353,
+          "DE": 1102,
+          "ES": 2724
+        },
+        "export": {
+          "CH": 83,
+          "GB": 2657,
+          "LU": 125,
+          "IT-NO": 200
+        }
+      },
+      {
+        "datetime": "2026-04-26T14:00:00.000Z",
+        "updatedAt": "2026-04-26T16:10:07.341Z",
+        "import": {
+          "BE": 2574,
+          "CH": 524,
+          "DE": 1839,
+          "ES": 1704
+        },
+        "export": {
+          "GB": 3597,
+          "LU": 255,
+          "IT-NO": 446
+        }
+      },
+      {
+        "datetime": "2026-04-26T15:00:00.000Z",
+        "updatedAt": "2026-04-26T18:10:50.325Z",
+        "import": {
+          "BE": 2714,
+          "CH": 800,
+          "DE": 1941,
+          "ES": 387
+        },
+        "export": {
+          "ES": 169,
+          "GB": 3249,
+          "LU": 275,
+          "IT-NO": 847
+        }
+      },
+      {
+        "datetime": "2026-04-26T16:00:00.000Z",
+        "updatedAt": "2026-04-26T18:24:36.629Z",
+        "import": {
+          "BE": 3560,
+          "CH": 1451,
+          "DE": 2817
+        },
+        "export": {
+          "ES": 2644,
+          "GB": 2336,
+          "LU": 203,
+          "IT-NO": 1546
+        }
+      },
+      {
+        "datetime": "2026-04-26T17:00:00.000Z",
+        "updatedAt": "2026-04-26T19:24:53.586Z",
+        "import": {
+          "BE": 3460,
+          "CH": 390,
+          "DE": 2060
+        },
+        "export": {
+          "ES": 1278,
+          "GB": 3031,
+          "LU": 207,
+          "IT-NO": 1686
+        }
+      },
+      {
+        "datetime": "2026-04-26T18:00:00.000Z",
+        "updatedAt": "2026-04-26T20:10:25.379Z",
+        "import": {
+          "BE": 4395,
+          "CH": 272,
+          "DE": 1919,
+          "ES": 1736
+        },
+        "export": {
+          "GB": 3392,
+          "LU": 207,
+          "IT-NO": 1930
+        }
+      },
+      {
+        "datetime": "2026-04-26T19:00:00.000Z",
+        "updatedAt": "2026-04-26T21:08:59.628Z",
+        "import": {
+          "BE": 3841,
+          "CH": 483,
+          "DE": 2834,
+          "ES": 1995
+        },
+        "export": {
+          "GB": 3660,
+          "LU": 117,
+          "IT-NO": 3816
+        }
+      },
+      {
+        "datetime": "2026-04-26T20:00:00.000Z",
+        "updatedAt": "2026-04-26T22:09:57.222Z",
+        "import": {
+          "BE": 5331,
+          "CH": 598,
+          "DE": 3055,
+          "ES": 2073
+        },
+        "export": {
+          "GB": 2360,
+          "LU": 168,
+          "IT-NO": 4079
+        }
+      },
+      {
+        "datetime": "2026-04-26T21:00:00.000Z",
+        "updatedAt": "2026-04-26T23:08:20.676Z",
+        "import": {
+          "BE": 3490,
+          "CH": 1470,
+          "DE": 1895,
+          "ES": 1853
+        },
+        "export": {
+          "GB": 3296,
+          "LU": 164,
+          "IT-NO": 3747
+        }
+      },
+      {
+        "datetime": "2026-04-26T22:00:00.000Z",
+        "updatedAt": "2026-04-27T00:53:45.713Z",
+        "import": {
+          "BE": 3165,
+          "CH": 1964,
+          "DE": 2552,
+          "ES": 2537
+        },
+        "export": {
+          "GB": 3564,
+          "LU": 150,
+          "IT-NO": 4828
+        }
+      },
+      {
+        "datetime": "2026-04-26T23:00:00.000Z",
+        "updatedAt": "2026-04-27T01:08:55.011Z",
+        "import": {
+          "BE": 3663,
+          "CH": 1739,
+          "DE": 2516,
+          "ES": 3235
+        },
+        "export": {
+          "GB": 2835,
+          "LU": 196,
+          "IT-NO": 3130
+        }
+      },
+      {
+        "datetime": "2026-04-27T00:00:00.000Z",
+        "updatedAt": "2026-04-27T03:08:40.583Z",
+        "import": {
+          "BE": 3118,
+          "CH": 2349,
+          "DE": 2417,
+          "ES": 2446
+        },
+        "export": {
+          "GB": 3683,
+          "LU": 110,
+          "IT-NO": 4931
+        }
+      },
+      {
+        "datetime": "2026-04-27T01:00:00.000Z",
+        "updatedAt": "2026-04-27T03:08:46.541Z",
+        "import": {
+          "BE": 3784,
+          "CH": 2516,
+          "DE": 1934,
+          "ES": 1874
+        },
+        "export": {
+          "GB": 2479,
+          "LU": 281,
+          "IT-NO": 3552
+        }
+      },
+      {
+        "datetime": "2026-04-27T02:00:00.000Z",
+        "updatedAt": "2026-04-27T03:53:26.334Z",
+        "import": {
+          "BE": 3974,
+          "CH": 2150,
+          "DE": 1897,
+          "ES": 2282
+        },
+        "export": {
+          "GB": 2803,
+          "LU": 222,
+          "IT-NO": 4592
+        }
+      },
+      {
+        "datetime": "2026-04-27T03:00:00.000Z",
+        "updatedAt": "2026-04-27T04:53:43.798Z",
+        "import": {
+          "BE": 4113,
+          "CH": 1023,
+          "DE": 1791,
+          "ES": 2256
+        },
+        "export": {
+          "GB": 3207,
+          "LU": 115,
+          "IT-NO": 3292
+        }
+      },
+      {
+        "datetime": "2026-04-27T04:00:00.000Z",
+        "updatedAt": "2026-04-27T06:08:56.946Z",
+        "import": {
+          "BE": 4825,
+          "CH": 224,
+          "DE": 2073,
+          "ES": 2162
+        },
+        "export": {
+          "GB": 2692,
+          "LU": 191,
+          "IT-NO": 4501
+        }
+      },
+      {
+        "datetime": "2026-04-27T05:00:00.000Z",
+        "updatedAt": "2026-04-27T07:25:17.435Z",
+        "import": {
+          "BE": 3166,
+          "CH": 140,
+          "DE": 2736,
+          "ES": 1726
+        },
+        "export": {
+          "GB": 3150,
+          "LU": 160,
+          "IT-NO": 4024
+        }
+      },
+      {
+        "datetime": "2026-04-27T06:00:00.000Z",
+        "updatedAt": "2026-04-27T09:09:16.345Z",
+        "import": {
+          "BE": 4012,
+          "CH": 860,
+          "DE": 2037,
+          "ES": 925
+        },
+        "export": {
+          "GB": 3185,
+          "LU": 213,
+          "IT-NO": 4086
+        }
+      },
+      {
+        "datetime": "2026-04-27T07:00:00.000Z",
+        "updatedAt": "2026-04-27T09:24:42.183Z",
+        "import": {
+          "BE": 3546,
+          "CH": 1146,
+          "DE": 1731,
+          "ES": 758
+        },
+        "export": {
+          "GB": 3356,
+          "LU": 147,
+          "IT-NO": 4409
+        }
+      },
+      {
+        "datetime": "2026-04-27T08:00:00.000Z",
+        "updatedAt": "2026-04-27T09:24:31.372Z",
+        "import": {
+          "BE": 4487,
+          "CH": 1343,
+          "DE": 2283,
+          "ES": 899
+        },
+        "export": {
+          "GB": 2992,
+          "LU": 192,
+          "IT-NO": 3877
+        }
+      },
+      {
+        "datetime": "2026-04-27T09:00:00.000Z",
+        "updatedAt": "2026-04-27T09:24:31.372Z",
+        "import": {
+          "BE": 3981,
+          "CH": 1062,
+          "DE": 2645,
+          "ES": 1398
+        },
+        "export": {
+          "GB": 2221,
+          "LU": 96,
+          "IT-NO": 3193
+        }
+      }
+    ],
+    "_disclaimer": "SANDBOX MODE: intentionally inaccurate data for integration testing. For live data, head over to https://app.electricitymaps.com/developer-hub/playground?trial=true and request access."
+  }
+}

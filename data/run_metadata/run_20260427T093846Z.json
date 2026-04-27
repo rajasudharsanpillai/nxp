@@ -1,0 +1,11 @@
+{
+  "stage": "bronze",
+  "zone": "FR",
+  "datetime": "2026-04-25 16:39",
+  "mix_hours": 1,
+  "ingestion_time": "2026-04-27T09:38:43.679490+00:00",
+  "flow_record": "data\\bronze\\flows\\year=2026\\month=04\\day=27\\flows_20260427T093843Z_history.json",
+  "mix_records": [
+    "data\\bronze\\mix\\year=2026\\month=04\\day=27\\mix_20260427T093843Z_2026-04-25_16-39.json"
+  ]
+}

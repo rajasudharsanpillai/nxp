@@ -1,0 +1,43 @@
+{
+  "ingested_at": "2026-04-27T09:09:18.619258+00:00",
+  "source_url": "https://api.electricitymaps.com/v4/electricity-mix/past?zone=FR&datetime=2026-04-25+16%3A39",
+  "zone": "FR",
+  "data": {
+    "zone": "FR",
+    "temporalGranularity": "hourly",
+    "unit": "MW",
+    "data": [
+      {
+        "datetime": "2026-04-25T16:00:00.000Z",
+        "updatedAt": "2026-04-26T17:24:53.376Z",
+        "isEstimated": true,
+        "estimationMethod": "SANDBOX_MODE_DATA",
+        "mix": {
+          "nuclear": 41480.019,
+          "geothermal": null,
+          "biomass": 878.039,
+          "coal": 0,
+          "wind": 1249.148,
+          "solar": 6779.908,
+          "hydro": 5112.877,
+          "gas": 397.13,
+          "oil": 38.951,
+          "unknown": null,
+          "hydro storage": {
+            "charge": 1027.178,
+            "discharge": null
+          },
+          "battery storage": {
+            "charge": null,
+            "discharge": 11.773
+          },
+          "flows": {
+            "exports": 12533,
+            "imports": 41
+          }
+        }
+      }
+    ],
+    "_disclaimer": "SANDBOX MODE: intentionally inaccurate data for integration testing. For live data, head over to https://app.electricitymaps.com/developer-hub/playground?trial=true and request access."
+  }
+}
